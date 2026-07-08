@@ -1,0 +1,23 @@
+.hero {
+    min-height: 20vh;
+
+    padding-top: 140px;
+
+    display: flex;
+    justify-content: center;
+    
+}
+.content{
+    border-color: blue;
+    border-radius: 10px;
+}
+
+.hero h1{
+    font-size: 2.8rem;
+    margin-bottom: 20px;   /* Space below the heading */
+}
+
+.hero p{
+    font-size: 1.08rem;
+    margin: 0;             /* Remove default margin */
+}

@@ -1,0 +1,100 @@
+.wrapper {
+    position: relative;
+    width: 850px;
+    max-width: 95%;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.wrapper input {
+
+    width: 100%;
+
+    padding: 22px 180px 22px 25px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, .15);
+
+    color: white;
+
+    font-size: 1rem;
+}
+
+.wrapper input::placeholder {
+
+    color: rgba(255, 255, 255, .5);
+}
+
+.wrapper button {
+
+    position: absolute;
+
+    top: 50%;
+
+    right: 10px;
+
+    transform: translateY(-50%);
+
+    height: 48px;
+
+    padding: 0 28px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #6d7cff;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.wrapper button:hover {
+
+    background: #5166ff;
+}
+
+.wrapper button:disabled {
+
+    opacity: 0.75;
+
+    cursor: not-allowed;
+
+    background: #5b68e6;
+}
+
+/* .spinner{
+
+    width:18px;
+    height:18px;
+
+    border:2px solid rgba(255,255,255,.35);
+    border-top:2px solid white;
+
+    border-radius:50%;
+
+    animation:spin .8s linear infinite;
+}
+
+@keyframes spin{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+} */
