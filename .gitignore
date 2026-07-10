@@ -141,3 +141,11 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+PORT=5000
+
+# Claude API key — used for claim extraction and web-search-backed verification
+ANTHROPIC_API_KEY=your_anthropic_api_key
+
+# OpenAI API key — used for Whisper transcription (see README for a local-whisper alternative)
+OPENAI_API_KEY=your_openai_api_key
